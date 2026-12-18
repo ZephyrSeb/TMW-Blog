@@ -32,7 +32,13 @@
             <td><p><code>t:, type:</code></td><td>Searches for cards with the corresponding type, subtype, or supertype.</p></td>
         </tr>
         <tr>
+            <td><p><code>friendly:</code></td><td>Searches for cards friendly to the corresponding type.</p></td>
+        </tr>
+        <tr>
             <td><p><code>o:</code></td><td>Searches the card's textbox for the corresponding text.</p></td>
+        </tr>
+        <tr>
+            <td><p><code>talent:</code></td><td>Searches the card's textbox for the corresponding talent keyword.</p></td>
         </tr>
         <tr>
             <td><p><code>mv:</code></td><td>Searches for cards with the corresponding mana value.</p></td>
@@ -59,16 +65,25 @@
             <td><p><code>w:</code></td><td>Searches for cards with the corresponding watermark.</p></td>
         </tr>
         <tr>
+            <td><p><code>year:</code></td><td>Searches for cards that were released in the corresponding year.</p></td>
+        </tr>
+        <tr>
+            <td><p><code>precon:</code></td><td>Searches for cards that appear in the corresponding preconstructed deck.</p></td>
+        </tr>
+        <tr>
             <td><p><code>create:</code></td><td>Searches for cards that create tokens or conjure cards of the corresponding type.</p></td>
         </tr>
         <tr>
-            <td><p><code>is:</code></td><td>Searches for cards with the corresponding property. currently, you can check for <code>is:permanent</code>, <code>is:historic</code>, <code>is:dfc</code>, <code>is:split</code>, <code>is:vanilla</code>, <code>is:undead</code>, or <code>is:party</code>.</p></td>
+            <td><p><code>is:</code></td><td>Searches for cards with the corresponding property. currently, you can check for <code>is:permanent</code>, <code>is:historic</code>, <code>is:dfc</code>, <code>is:split</code>, <code>is:vanilla</code>, <code>is:undead</code>, <code>is:party</code>, or <code>is:commander</code>.</p></td>
         </tr>
         <tr>
             <td><p><code>is:random</code></td><td>Searches for a random card that matches the other filters.</p></td>
         </tr>
         <tr>
-            <td><p><code>tag:</code></p></td><td>Searches for cards with the corresponding card tag. Currently supports <code>cantrip</code>, <code>domt</code>, <code>mana-rock</code>, <code>predefined-artifact</code>, <code>predefined-world</code>.</td>
+            <td><p><code>legal:</code></td><td>Searches for cards legal in the corresponding format. Accepts <code>legal:standard</code>, <code>legal:primordial</code>, <code>legal:pioneer</code>, <code>legal:legacy</code>, or <code>legal:commander</code></p></td>
+        </tr>
+        <tr>
+            <td><p><code>tag:</code></p></td><td>Searches for cards with the corresponding card tag. Currently supports <code>cantrip</code>, <code>domt</code>, <code>mana-rock</code>, <code>predefined-artifact</code>, <code>predefined-world</code>, <code>ramp</code>, <code>tutor</code>.</td>
         </tr>
     </table>
     <p>For search terms that search by color or number, you can also use inequalities to find all cards that meet the inequality.</p>

@@ -1,0 +1,46 @@
+1 Commander's Sphere
+1 Mana Geode
+1 Gold Rings
+1 Battle of the People
+1 Filing Bot
+1 Busy Secretary
+1 Arran, the Intern
+1 Bad Bishop
+1 Disciplined Paintslinger
+1 Etian Waevsen
+1 Drabos
+1 Ophelia Bennett
+1 Marinette Lemoine
+1 Gameshow Mascot
+1 Helpful Team Player
+1 Hoverboard Ace
+1 Jesse's Biggest Fan
+1 Queen's Bishop
+1 Safety Inspector
+1 Station Sifter
+1 Tenacious Latcher
+1 Dannive's Vision
+1 Expulsion
+1 With Our Powers Combined
+1 Brazen Bash
+1 Refined Reception
+1 Out of Your League
+1 Pooled Knowledge
+1 Sting Like a Bee
+4 Forest
+4 Island
+4 Mountain
+4 Plains
+4 Swamp
+1 Command Tower
+1 Command Beacon
+1 Evolving Wilds
+1 Base Camp
+1 Stick Together
+1 Rent a Party
+
+1 Norman, from Operations
+1 Meghan, from Marketing
+1 Amanda, from Finance
+1 Jim, from R&D
+1 Courtney, from HR

@@ -1076,9 +1076,9 @@ When Board Knight dies, each opponent sacrifices a tapped creature.</text>
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Common</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Common</rarity>
+            </set>
         </card>
         <card>
             <name>Cannon Blast</name>
@@ -2474,9 +2474,10 @@ Enchanted creature gets +3/+3.
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Uncommon</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Uncommon</rarity>
+            </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Fortune Buccaneer</name>
@@ -2914,10 +2915,11 @@ Whenever Guard of Selkie Bay outflanks a creature, untap that creature.</text>
                 <layout>transform</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Rare</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Rare</rarity>
+            </set>
 			<backface>Thorny Forest Guide</backface>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Hawkrose's Pet</name>
@@ -3082,6 +3084,7 @@ When a creature an opponent controls dies, it's controller loses 1 life.</text>
                 <rarity>Mythic</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Hunter of the Scent</name>
@@ -3241,9 +3244,11 @@ _Channel_ — {G/U}, discard Jay Johnson: Search your library for a basic Island
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Uncommon</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Uncommon</rarity>
+            </set>
+            <tag>ramp</tag>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Jeanne &amp; Marie, Evil Sisters</name>
@@ -3479,10 +3484,11 @@ Create a High Seas token. _(It's a world enchantment with "Lands are Islands in 
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Common</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Common</rarity>
+            </set>
 			<related>High Seas Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Leaf Gilder</name>
@@ -3498,9 +3504,10 @@ Create a High Seas token. _(It's a world enchantment with "Lands are Islands in 
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KFS</code>
-    <rarity>Common</rarity>
-</set>
+                <code>KFS</code>
+                <rarity>Common</rarity>
+            </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Licensed Privateer</name>
@@ -3600,10 +3607,11 @@ Whenever a creature you control is outflanked, it gets +2/+0 until end of turn.<
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Mythic</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Mythic</rarity>
+            </set>
 			<related>Bird Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Lumen Portender</name>
@@ -3683,9 +3691,10 @@ _Spellbind_ — {3}, {T}, Sacrifice Luminescent Lake: Draw two cards. Activate o
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Uncommon</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Uncommon</rarity>
+            </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Marauding Pirates</name>
@@ -4282,6 +4291,7 @@ When Party Trickster enters the battlefield, you may attach up to one aura card 
                 <rarity>Rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
 			<related>Treasure Token</related>
         </card>
         <card>
@@ -5276,10 +5286,11 @@ Roses you control have "{T}, Sacrifice this artifact: Target creature gains outf
                 <layout>transform</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Rare</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Rare</rarity>
+            </set>
 			<backface>Aklanys, the Sunken City</backface>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Seaweed Farmer</name>
@@ -5856,9 +5867,10 @@ Other non-Humans you control have ward {1}.
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Mythic</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Mythic</rarity>
+            </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Tangle Attunement</name>
@@ -5877,10 +5889,11 @@ Enchanted creature has "{T}: Add {G}{G}."
                 <layout>transform</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Uncommon</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Uncommon</rarity>
+            </set>
 			<backface>Thornwood Tangle</backface>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Taste the Forest Mushrooms</name>
@@ -6885,13 +6898,14 @@ Very Angry Mob gets +1/+0 for each other creature named Very Angry Mob you contr
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KFS</code>
-    <rarity>Common</rarity>
-</set>
-<set>
-    <code>KOF</code>
-    <rarity>Common</rarity>
-</set>
+                <code>KFS</code>
+                <rarity>Common</rarity>
+            </set>
+            <set>
+                <code>KOF</code>
+                <rarity>Common</rarity>
+            </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Wall of Thorns</name>
@@ -7301,9 +7315,10 @@ As long as you control an Island, whenever a creature you control with flying de
                 <layout>normal</layout>
             </prop>
             <set>
-    <code>KOF</code>
-    <rarity>Rare</rarity>
-</set>
+                <code>KOF</code>
+                <rarity>Rare</rarity>
+            </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Zephyr Gull</name>
@@ -7893,6 +7908,7 @@ At the beginning of each player's draw step, that player draws an additional car
                 <code>CRO</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Axptl, Ectropian Devourer</name>
@@ -8271,6 +8287,7 @@ Draw a card.</text>
                 <code>CRO</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Cassin, Wind Mage</name>
@@ -8547,6 +8564,7 @@ Remove three red counters from Chromatic Mage: Exile the top card of your librar
                 <rarity>Mythic</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Chromos, Source of All</name>
@@ -8588,6 +8606,7 @@ Prisms you control have "{T}: Add one mana of any color."</text>
                 <rarity>Rare</rarity>
             </set>
 			<related>Prism Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>City Painter</name>
@@ -8648,6 +8667,7 @@ Remove a color counter from Classical Chameleon: Add one mana of that counter's 
                 <code>CRO</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Cleansing Wildfire</name>
@@ -8930,6 +8950,7 @@ At the beginning of combat on your turn, if your allegiance to red is at least f
                 <rarity>Common</rarity>
             </set>
 			<related>Prism Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Crystal Prism</name>
@@ -8969,6 +8990,7 @@ _Landfall_ — Whenever a land enters the battlefield under your control, create
                 <rarity>Rare</rarity>
             </set>
 			<related>Prism Token</related>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Curling Snake</name>
@@ -10171,6 +10193,7 @@ Create a Prism token. _(Your creatures can help you cast this spell. Each creatu
                 <rarity>Common</rarity>
             </set>
 			<related>Prism Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Let Them Eat Cake</name>
@@ -10886,6 +10909,7 @@ Counter target spell. Its controller mills twice X cards, where X is the mana va
                 <code>CRO</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Pool Siphon</name>
@@ -10905,6 +10929,7 @@ Counter target spell. Its controller mills twice X cards, where X is the mana va
                 <code>CRO</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Pool Skater</name>
@@ -10965,6 +10990,7 @@ Possessed Gargoyle can attack as though it didn't have defender if an opponent c
                 <code>CRO</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Prismatic Grotto</name>
@@ -12490,6 +12516,7 @@ Your allegiance to each color and each combination of colors is increased by one
             </set>
 			<related>World of Color Token</related>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Black Market Deal</name>
@@ -12865,6 +12892,7 @@ Create two 1/1 colorless Human creature tokens. Put a white counter on each of t
                 <rarity>Rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Emerald Color Cell</name>
@@ -12885,6 +12913,7 @@ Create two 1/1 colorless Human creature tokens. Put a white counter on each of t
                 <rarity>Rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Indigo Color Cell</name>
@@ -12905,6 +12934,7 @@ Create two 1/1 colorless Human creature tokens. Put a white counter on each of t
                 <rarity>Rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Ivory Color Cell</name>
@@ -12925,6 +12955,7 @@ Create two 1/1 colorless Human creature tokens. Put a white counter on each of t
                 <rarity>Rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Scarlet Color Cell</name>
@@ -12945,6 +12976,7 @@ Create two 1/1 colorless Human creature tokens. Put a white counter on each of t
                 <rarity>Rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Puretwine</name>
@@ -14132,6 +14164,7 @@ When Battle for Dragma is defeated, search your library for an artifact card, pu
                 <rarity>Mythic</rarity>
             </set>
 			<related>Treasure Token</related>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Battle Organ</name>
@@ -14295,6 +14328,7 @@ Bountiful Supplies enters the battlefield with a charge counter on it. If it was
                 <code>ABY</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Bracers of the Waves</name>
@@ -14902,6 +14936,7 @@ Reach*</text>
                 <code>ABY</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Deserted Sanctuary</name>
@@ -15375,6 +15410,7 @@ Enchanted creature is a Horse with horsemanship and has base power and toughness
                 <rarity>Rare</rarity>
             </set>
 			<related>Desert Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Eruption of Lavos' Rest</name>
@@ -15916,6 +15952,7 @@ When Hackley deals combat damage to a player, destroy target noncreature artifac
                 <rarity>Rare</rarity>
             </set>
 			<related>Food Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Hidden in the Barrels</name>
@@ -16525,6 +16562,7 @@ As long as Magnan Trainee is equipped, it can attack as though it didn't have de
                 <code>ABY</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Maximus' Command</name>
@@ -16957,6 +16995,7 @@ Whenever a permanent enters the battlefield under your control from a graveyard,
                 <code>ABY</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Obliterating Light</name>
@@ -17002,6 +17041,7 @@ Escape — {B}{G}, Sacrifice a Desert.</text>
                 <rarity>Rare</rarity>
             </set>
 			<related>Desert Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>One-Eyed Jack</name>
@@ -17047,6 +17087,7 @@ When an equipment enters the battlefield from your graveyard, you may attach it 
             </set>
 			<related>Salvaged Artifact</related>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Patient Antlion</name>
@@ -17570,6 +17611,7 @@ Whenever you cast a noncreature spell, untap Saint Exsia. You gain 2 life.
                 <code>ABY</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Saint Iris, the Empowered</name>
@@ -17693,6 +17735,7 @@ When Saint Iris enters the battlefield, Saint Iris deals 3 damage to any target 
                 <rarity>Uncommon</rarity>
             </set>
 			<related>Desert Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Sandslide</name>
@@ -18886,6 +18929,7 @@ Enchanted creature doesn't untap during its controllers untap step.
                 <code>ABY</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Trung Elder</name>
@@ -19274,6 +19318,7 @@ When Wuxia, Home of the Wu enters the battlefield, surveil 1, then sacrifice it 
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Despian Portal</name>
@@ -19293,6 +19338,7 @@ When Wuxia, Home of the Wu enters the battlefield, surveil 1, then sacrifice it 
                 <code>CABY</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Elias' Spellbook</name>
@@ -19317,6 +19363,7 @@ When Wuxia, Home of the Wu enters the battlefield, surveil 1, then sacrifice it 
 			<related>Sickening Radiance</related>
 			<related>Water Wings</related>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Exit, Pursued by a Bear</name>
@@ -19503,6 +19550,7 @@ At the beginning of your upkeep, you may put a card exiled with Scenic Route on 
                 <code>CABY</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Search for Knowledge</name>
@@ -19968,6 +20016,7 @@ Search your library for a nonlegendary land card, put it on the battlefield tapp
                 <code>WOG</code>
                 <rarity>Mythic</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Antimagic Bolt</name>
@@ -20029,6 +20078,7 @@ Arctic Truffle Hunter enters the battlefield with an ice counter on it.
                 <code>WOG</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Armor of Duality</name>
@@ -20819,6 +20869,7 @@ When Chillbite Pegasus enters the battlefield, if an opponent control more lands
                 <code>WOG</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Cinder Egg</name>
@@ -21004,6 +21055,7 @@ Choose {P/2}. If this spell was cast for its pinnacle cost, you may choose the s
             </set>
 			<related>Treefolk Token</related>
 			<related>Forest Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Crux of Insight</name>
@@ -21426,6 +21478,7 @@ Search your library for up to {P/2} basic land cards and reveal them. Put one on
                 <code>WOG</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Emerging Pintail</name>
@@ -21790,6 +21843,7 @@ Sacrifice a land: Untap target creature. It must block Flaming Fly Trap this tur
                 <code>WOG</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Flaming Thicket</name>
@@ -21811,6 +21865,7 @@ _Landfall_ — Whenever a land enters the battlefield under your control, put tw
                 <code>WOG</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Flanking Wolf</name>
@@ -22072,6 +22127,7 @@ As long as Frozen Pince Falcon has four or more ice counters on it, it gets +3/+
                 <code>WOG</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Giant Sand Wurm</name>
@@ -22485,6 +22541,7 @@ transforms, create a Food token.
                 <code>WOG</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Hot-Tempered Hooligan</name>
@@ -22621,6 +22678,7 @@ Create {P/2} Shifter tokens.</text>
                 <rarity>Uncommon</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Iceshell Crab</name>
@@ -23082,6 +23140,7 @@ Choose one. If the sacrificed creature had power 4 or greater, choose any number
                 <code>CWOG</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Loyal Tracker</name>
@@ -23301,6 +23360,7 @@ Melds with Rosma, Spirit of the Wisteros Tree</text>
                 <code>WOG</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Monumental Growth</name>
@@ -23616,6 +23676,8 @@ If you control three or more snow permanents, you may instead search your librar
                 <code>WOG</code>
                 <rarity>Rare</rarity>
             </set>
+            <tag>ramp</tag>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Peat Bog Scrounger</name>
@@ -23697,6 +23759,7 @@ When Pilgrim's Eye enters the battlefield, you may search your library for a bas
                 <code>WOG</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Pillars of Obsidian</name>
@@ -23840,6 +23903,7 @@ When Primal Hunter transforms, tap target creature you don't control.
                 <code>WOG</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Prosperous Drake</name>
@@ -23997,6 +24061,7 @@ Return, target permanent card with mana value {P/3} or less from your graveyard 
                 <code>WOG</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Reverse the Polarityᴹᵂ</name>
@@ -24928,6 +24993,7 @@ Destroy target land. Its controller may search their library for up to {P/1} bas
                 <code>WOG</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Terror of the Frozen Ocean</name>
@@ -24969,6 +25035,7 @@ Whenever you cast an instant or sorcery spell, return up to one target spell or 
                 <rarity>Mythic</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>The Fall</name>
@@ -25044,6 +25111,7 @@ Whenever you cast an instant or sorcery spell, return up to one target spell or 
                 <code>WOG</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Thousand Eyes</name>
@@ -25261,6 +25329,7 @@ You may play an additional land this turn.</text>
                 <rarity>Rare</rarity>
             </set>
 			<related>Shifter Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Tree of the Dead</name>
@@ -25398,6 +25467,7 @@ When Twin-Headed Manefang enters the battlefield, if you control a snow permanen
                 <code>WOG</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Uldrin, Aponia's Protégé</name>
@@ -25482,7 +25552,7 @@ Whenever you cast a mystical spell with potency 8 or greater, Unnatural Octopus 
         </card>
         <card>
             <name>Unstoppable Juggernaut</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 Unstoppable Juggernaut attacks each combat if able.
 Unstoppable Juggernaut can't be blocked by walls.</text>
             <prop>
@@ -25874,6 +25944,7 @@ At the beginning of combat on your turn, if Wisterian Devourer's power is 4 or g
                 <code>WOG</code>
                 <rarity>Common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Wisterosma</name>
@@ -26676,6 +26747,7 @@ Whenever you attack one or more players, for each player you attacked, create a 
 			<related>Fireball</related>
 			<related>Frost Fingers</related>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Snow Spirit Token</name>
@@ -27057,6 +27129,7 @@ Draw a card.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Cleric Class</name>
@@ -27104,6 +27177,7 @@ Sacrifice this artifact: Draw a card.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Compulsive Research Paper</name>
@@ -27222,6 +27296,7 @@ You get two spark counters.</text>
                 <rarity>Mythic</rarity>
             </set>
 			<related>Spark Counter</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Dreselia's Kindness</name>
@@ -27286,6 +27361,7 @@ Choose a Background</text>
                 <code>CTMW</code>
                 <rarity>Uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Expressive Elemental</name>
@@ -27332,6 +27408,7 @@ _Channel_ — {R}, Discard Expressive Elemental: You get a spark counter.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Forest's Protector</name>
@@ -27536,6 +27613,7 @@ Choose a Background</text>
                 <code>CTMW</code>
                 <rarity>Mythic</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Jarad Killian, Travelling Artist</name>
@@ -27742,6 +27820,7 @@ When Lumen Archer enters the battlefield, choose one —
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Moss Diamond</name>
@@ -27766,6 +27845,7 @@ When Lumen Archer enters the battlefield, choose one —
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Orchid Mantis</name>
@@ -27889,6 +27969,7 @@ If a land entering the battlefield under your control would trigger an ability o
                 <code>CTMW</code>
                 <rarity>Mythic</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Planar Journey</name>
@@ -27909,6 +27990,7 @@ You get two spark counters.</text>
                 <rarity>Common</rarity>
             </set>
 			<related>Spark Counter</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Prison Guard</name>
@@ -28119,6 +28201,7 @@ Whenever a creature you control dies, create a number of Blood tokens equal to i
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Solver of Riddles</name>
@@ -28270,6 +28353,7 @@ Remove two loyalty counters from among planeswalkers you control and/or spark co
                 <rarity>Common</rarity>
             </set>
 			<related>Spark Counter</related>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Unwitting Accomplice</name>
@@ -28886,6 +28970,7 @@ Whenever you pay life to activate an ability of a land source, Dune Survivalist 
                 <rarity>rare</rarity>
             </set>
 			<related>Desert Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Enchanted Graverobber</name>
@@ -28925,6 +29010,7 @@ Whenever Enchanted Graverobber attacks, you may discard a card. When you do, ret
                 <rarity>uncommon</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Feather of Truth</name>
@@ -29167,6 +29253,7 @@ As long as it's your turn, Reconstructed Heron has first strike.
                 <rarity>rare</rarity>
             </set>
 			<related>Desert Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Sacred Grounds</name>
@@ -29206,6 +29293,7 @@ As long as it's your turn, Reconstructed Heron has first strike.
                 <rarity>uncommon</rarity>
             </set>
 			<related>Desert Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Sandrider Sphinx</name>
@@ -29617,6 +29705,7 @@ A player losing unspent mana causes that player to lose that much life.</text>
                 <code>SKA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Astral Projector</name>
@@ -29676,6 +29765,7 @@ _Channel_ — {B/G}{B/G}, Discard Balance of Spirit: Return target permanent car
                 <code>SKA</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Bane of the Eight Swamps</name>
@@ -29850,6 +29940,7 @@ If you control a modified creature, untap up to one land you control.</text>
                 <code>SKA</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Bounding Tiger</name>
@@ -30519,6 +30610,7 @@ Two target creatures gain shadow until end of turn.</text>
                 <rarity>mythic</rarity>
             </set>
 			<related>Saproling Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Electric Whip</name>
@@ -30616,6 +30708,7 @@ _Superheroic_ — Whenever Energy Manipulator becomes the target of a spell or a
                 <code>SKA</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Enormous Energy Blade</name>
@@ -30769,6 +30862,7 @@ Whenever another modified creature you control dies, draw a card and you lose 1 
                 <code>SKA</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Fiesty Fashionista</name>
@@ -31184,6 +31278,7 @@ At the beginning of combat on your turn, target Hero creature you control gets +
                 <code>SKA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Hinanjo, Home of the Kami</name>
@@ -31704,6 +31799,7 @@ _Channel_ — {2}{G}, Discard Kami of Natural Order: Search your library for a g
                 <code>SKA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Kami of Rebirth</name>
@@ -31879,6 +31975,7 @@ _Channel_ — {2}{G}, Discard Kami of the Bamboo Forest: Search your library for
                 <code>SKA</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Kami of the Hearth</name>
@@ -31936,6 +32033,7 @@ _Channel_ — {4}{G}, Discard Kami of the Lotus Flower: Target land you control 
                 <code>SKA</code>
                 <rarity>common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Kami of the Restless Mire</name>
@@ -32032,6 +32130,7 @@ _Channel_ — {2}{G}, Discard Kami of Verdant Lawns: Search your library for a b
                 <code>SKA</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Kami's Flare</name>
@@ -32808,6 +32907,7 @@ Suspend 3 — {1}{R}{R}</text>
                 <rarity>rare</rarity>
             </set>
 			<related>Shrine Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Patient Timekeeper</name>
@@ -33850,6 +33950,7 @@ Enchanted creature is a 1/1 Human with no abilities.</text>
                 <code>SKA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Shard of Time</name>
@@ -33946,6 +34047,7 @@ Enchanted permanent has "{T}: Add {G}{G}."</text>
                 <code>SKA</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Shimmer's Call</name>
@@ -34046,6 +34148,7 @@ Whenever another shrine enters the battlefield under your control, target oppone
                 <code>SKA</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Shrine of the Living Flame</name>
@@ -34103,6 +34206,7 @@ Whenever another shrine enters the battlefield under your control, target oppone
                 <code>SKA</code>
                 <rarity>common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Size Manipulator</name>
@@ -34342,6 +34446,7 @@ Forest Benefactor enters the battlefield with three power counters on it.
                 <code>SKA</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Taikan Sone</name>
@@ -34580,6 +34685,7 @@ _Channel_ — {1}{G}, Discard Cunning Kaiju: Search your library for a basic lan
                 <code>SKA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Tragic Backstory</name>
@@ -34738,7 +34844,7 @@ Unlimited Power deals 2 damage to any target.</text>
         </card>
         <card>
             <name>Unstoppable Kaiju</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 When Unstoppable Kaiju enters the battlefield or attacks, each player sacrifices a creature.
 _Channel_ — {2}{B}, Discard Cunning Kaiju: Each player sacrifices a creature.</text>
             <prop>
@@ -35582,6 +35688,7 @@ Return target creature to its owner's hand. If it had mana value {P/3} or less, 
                 <code>AZU</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Adapting Atrium</name>
@@ -35640,6 +35747,7 @@ Return target creature to its owner's hand. If it had mana value {P/3} or less, 
                 <rarity>rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Aether Vault</name>
@@ -35954,6 +36062,7 @@ When Apparition of the Future dies, target player mills three cards.</text>
                 <code>AZU</code>
                 <rarity>common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Archive Watchman</name>
@@ -36974,6 +37083,7 @@ Dragons you control have haste and "{R}: This creature gets +1/+0 until end of t
                 <code>AZU</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Drotaz' Creation</name>
@@ -37282,6 +37392,7 @@ _Magecraft_ — Whenever you cast or copy an instant or sorcery spell, Evoked Br
                 <code>AZU</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Fabled Steppe</name>
@@ -37422,6 +37533,7 @@ Mill {P/4} cards, then you may return a creature card from among the milled card
                 <rarity>uncommon</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Felix, Azure Adventurer</name>
@@ -37482,6 +37594,7 @@ When Feral Companion dies, create a 3/3 green Beast creature token.</text>
                 <code>AZU</code>
                 <rarity>common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Fiery Phantasm</name>
@@ -37540,6 +37653,7 @@ When Fiery Phantasm dies, it deals 2 damage to any target.</text>
                 <code>AZU</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Fomorian Giant</name>
@@ -37954,6 +38068,7 @@ When Ice Genasi enters the battlefield, tap target artifact or creature you don'
                 <code>AZU</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Illusory Lounge</name>
@@ -38362,6 +38477,7 @@ Metal Genasi gets +1/+0 for each charge counter on it.</text>
                 <rarity>rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Midday Sun</name>
@@ -38517,6 +38633,7 @@ When Moonstone Dragon dies, return target creature card with mana value less tha
                 <code>AZU</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Naturalization</name>
@@ -39187,6 +39304,7 @@ Enchanted land has "{T}, Add two mana in any combination of colors."</text>
                 <code>AZU</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Rash Dustspeaker</name>
@@ -39780,6 +39898,7 @@ Remove a time counter: Untap Stasis Charm.</text>
                 <rarity>common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Steel Defender</name>
@@ -40077,6 +40196,7 @@ _Magecraft_ — Whenever you cast or copy an instant or sorcery spell, draw a ca
                 <rarity>mythic</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>The Celestial</name>
@@ -40813,6 +40933,7 @@ Creatures you control with counters on them have "{T}: Add {G}."</text>
                 <code>AZU</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Wood Woad</name>
@@ -41085,6 +41206,8 @@ You can't lose the game this turn and your opponents can't win the game this tur
                 <code>AZA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Archmage's Charm</name>
@@ -41258,6 +41381,7 @@ You may play an additional land this turn.</text>
                 <code>AZA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Mind Shatter</name>
@@ -41316,6 +41440,7 @@ You may play an additional land this turn.</text>
                 <code>AZA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Rite of Harmony</name>
@@ -41374,6 +41499,7 @@ You may play an additional land this turn.</text>
                 <code>AZA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Stitch in Time</name>
@@ -41485,6 +41611,7 @@ Exile target creature or planeswalker. Search its controller's graveyard, hand, 
                 <code>AZA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Abundant Harvest</name>
@@ -41617,6 +41744,7 @@ Exile target creature or planeswalker. Search its controller's graveyard, hand, 
                 <code>AZA</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Dissipate</name>
@@ -42084,6 +42212,7 @@ Return target permanent to its owner's hand.</text>
                 <rarity>mythic</rarity>
             </set>
             <related>Forest Dryad Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Bonus Round</name>
@@ -42161,6 +42290,7 @@ Return target permanent to its owner's hand.</text>
                 <code>AZA</code>
                 <rarity>mythic</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>A Star Winks Out</name>
@@ -42220,6 +42350,7 @@ You may play an additional land on each of your turns.</text>
                 <rarity>uncommon</rarity>
             </set>
 			<related>Map Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Amilo, God of Light</name>
@@ -42302,6 +42433,7 @@ Whenever a creature you control deals combat damage to a player, if Aphine is pr
                 <rarity>mythic</rarity>
             </set>
 			<related>Forest Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Arises' Reflection</name>
@@ -42872,7 +43004,7 @@ When Cosmos Rider enters the battlefield, if it's protecting an asterism, draw a
                 <colors></colors>
                 <cmc>3</cmc>
                 <manacost>3</manacost>
-                <pt></pt>
+                <pt>3/3</pt>
                 <type>Artifact Creature — Giant</type>
                 <side>front</side>
                 <layout>normal</layout>
@@ -43582,6 +43714,7 @@ Sacrifice an artifact: Roll a d6.</text>
                 <rarity>rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Fluctuating Forest</name>
@@ -44480,6 +44613,7 @@ Whenever Leyline Walker deals combat damage to a player, draw a card, then disca
                 <code>NAT</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Livingwood Carpenter</name>
@@ -44498,6 +44632,7 @@ Whenever Leyline Walker deals combat damage to a player, draw a card, then disca
                 <code>NAT</code>
                 <rarity>common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Livingwood Gargoyle</name>
@@ -44554,6 +44689,7 @@ As long as you've caused chaos this turn, Livingwood Gargoyle can attack as thou
                 <code>NAT</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Lord of the Trance</name>
@@ -44755,6 +44891,7 @@ When you cast this spell, copy it X times. Roll to determine the potency of each
                 <rarity>rare</rarity>
             </set>
 			<related>Map Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Mariner's Compass</name>
@@ -45075,6 +45212,7 @@ _Constellation_ — Whenever an enchantment enters the battlefield under your co
                 <rarity>uncommon</rarity>
             </set>
 			<related>Soldier Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Pegasus' Square</name>
@@ -45425,6 +45563,7 @@ Devour Enchantments 1*</text>
                 <code>NAT</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Scare Away</name>
@@ -46149,6 +46288,7 @@ When Surging Fields goes to the graveyard from the battlefield, surveil 1.
                 <code>NAT</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Surging Turmoil</name>
@@ -46267,6 +46407,7 @@ Whenever a creature enters the battlefield under your control, put two +1/+1 cou
                 <rarity>rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>The Northern Crown</name>
@@ -48337,6 +48478,7 @@ Conjure two Wound cards into your library, then shuffle.</text>
                 <rarity>rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Bloodthirsty Spider</name>
@@ -48497,6 +48639,7 @@ Draw a card and create a Blood token.</text>
                 <code>VCL</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Camouflaged Zombie</name>
@@ -49083,6 +49226,7 @@ _Delirium_ — Deathcap Cultivator has deathtouch as long as there are four or m
                 <code>VCL</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Deceased Butler</name>
@@ -49704,6 +49848,7 @@ _Delirium_ — When Graveyard Investigator enters the battlefield, if there are 
                 <code>VCL</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Graveyard Stomper</name>
@@ -49724,6 +49869,7 @@ _Delirium_ — Graveyard Stomper can't attack or block unless there are four or 
                 <code>VCL</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Graveyard Viper</name>
@@ -49764,7 +49910,7 @@ _Delirium_ — Graveyard Stomper can't attack or block unless there are four or 
         </card>
         <card>
             <name>Grotesque Ornament</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 Damage is dealt to creatures in the form of -1/-1 counters.</text>
             <prop>
                 <coloridentity></coloridentity>
@@ -49914,6 +50060,7 @@ Whenever a Werewolf you control deals combat damage to a player, add {R} or {G}.
                 <rarity>uncommon</rarity>
             </set>
 			<related>Blood Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Hunter of Twilight</name>
@@ -50188,6 +50335,7 @@ Enchanted permanent is a 3/3 Zombie Spirit creature with haste.</text>
                 <code>VCL</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Locked Out</name>
@@ -50655,6 +50803,7 @@ Until end of turn, undead creatures you control have deathtouch and "When this c
                 <code>VCL</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Obstinate Jiangshi</name>
@@ -51264,6 +51413,7 @@ _Delirium_ — If there are four or more card types among cards in your graveyar
                 <code>VCL</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Rotting Ruins</name>
@@ -52053,6 +52203,7 @@ When Stubborn Phantasm enters the battlefield, you may reveal an enchantment car
                 <code>VCL</code>
                 <rarity>mythic</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Swarm of Zombies</name>
@@ -52592,6 +52743,7 @@ At the beginning of your first main phase, add {R}. If Balnik's Sun is on the ba
                 <code>VCL</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Vicious Chase</name>
@@ -54726,6 +54878,7 @@ Whenever you restore a permanent, create a Rose token.</text>
                 <code>DRT</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Restored Crimson Queen</name>
@@ -56578,6 +56731,7 @@ Reveal a creature card from your spellbook and put it into your hand.</text>
                 <rarity>uncommon</rarity>
             </set>
             <tag>DOMT</tag>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>D.O.M.T. Rogue</name>
@@ -56682,6 +56836,7 @@ Reveal an artifact card from your spellbook and put it into your hand.</text>
                 <rarity>uncommon</rarity>
             </set>
             <tag>DOMT</tag>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>D.O.M.T. Talons</name>
@@ -56812,6 +56967,7 @@ When D.O.M.T. Throne enters the battlefield or is defeated, you may search your 
                 <rarity>uncommon</rarity>
             </set>
             <tag>DOMT</tag>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>D.O.M.T. Vizier</name>
@@ -57048,6 +57204,7 @@ _Prehistoric_ — Creatures you control with no abilities get +1/+1.</text>
                 <code>FES</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Free Gift</name>
@@ -57068,6 +57225,7 @@ Return target permanent card that was put into your graveyard from anywhere this
                 <rarity>rare</rarity>
             </set>
 			<related>Present</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Favorite Things</name>
@@ -57698,6 +57856,7 @@ Whenever enchanted land is tapped for mana, its controller adds an additional on
                 <code>FES</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Gold Rings</name>
@@ -57719,6 +57878,7 @@ Whenever enchanted land is tapped for mana, its controller adds an additional on
                 <rarity>uncommon</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Good Tidings</name>
@@ -57821,7 +57981,7 @@ Sacrifice Hayward Eve: Target creature gains hexproof and indestructible until e
         </card>
         <card>
             <name>Hayward's Deck of Many Things</name>
-            <text>Indestructible
+            <text>*Indestructible*
 When Hayward's Deck of Many Things enters the battlefield, exile your library, conjure the deck of many things into your library, then shuffle.
 You can't lose the game due to effects of spells you cast.
 At the beginning of your upkeep, draw a card and you lose 1 life for each card counter you have.
@@ -57864,6 +58024,7 @@ Whenever you attack, target attacking creature gets +1/+1 for each card you've d
 			<related>D.O.M.T. Throne</related>
 			<related>D.O.M.T. Vizier</related>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Hayward's Entombment</name>
@@ -57964,6 +58125,7 @@ Highland Forest enters the battlefield tapped.</text>
                 <code>FES</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Horn of Targuf</name>
@@ -58352,6 +58514,7 @@ Choose one. If the gift was promised, choose one or both instead —
                 <code>FES</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Koko, World Ender</name>
@@ -58806,6 +58969,7 @@ Memory Album enters the battlefield with an ice counter on it. It the gift was p
                 <code>FES</code>
                 <rarity>common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Naughty or Nice</name>
@@ -59157,6 +59321,7 @@ Present Thief has haste as long as an opponent controls a Present.</text>
                 <code>FES</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Primeval Carnivore</name>
@@ -63017,6 +63182,7 @@ Create a green enchantment token with overgrow named Spreading Roots.</text>
                 <rarity>uncommon</rarity>
             </set>
             <frameoverride>card-land-colorless</frameoverride>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Budding Hydra</name>
@@ -63196,6 +63362,7 @@ Whenever a land creature you control deals combat damage to a player, return Eru
                 <code>NGA</code>
                 <rarity>mythic</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Fighting Trim</name>
@@ -63216,6 +63383,7 @@ As long as you control seven or more permanents with overgrow, creatures you con
                 <code>NGA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Grotto Terror</name>
@@ -63261,6 +63429,7 @@ When Grotto Terror enters the battlefield, choose one —
                 <code>NGA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Leaf Hopper</name>
@@ -63385,6 +63554,7 @@ If Nature's Revenge would be put into your graveyard from your library by a sour
             </set>
 			<related>Overgrowthᴹᵂ</related>
 			<related>Reaching Vines Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Photosynthesis</name>
@@ -63425,6 +63595,7 @@ Enchanted creature gets +2/+2.
                 <code>NGA</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Sun-Craved Creeper</name>
@@ -63527,6 +63698,7 @@ Topiary Stomper can't attack or block unless you control seven or more lands.</t
                 <code>NGA</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Uprooting Timbervore</name>
@@ -64429,6 +64601,7 @@ When Hardy Vegetation enters the battlefield, if its emerge cost was paid, creat
                 <rarity>uncommon</rarity>
             </set>
 			<related>Emptiness Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Haunted Outlaster</name>
@@ -64509,6 +64682,7 @@ When Haunted Outlaster dies, put a flying counter on up to one target creature.<
                 <rarity>uncommon</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Lost to the Winds</name>
@@ -64571,6 +64745,7 @@ _Null_ — As long as a permanent has left the battlefield this turn, colorless 
                 <rarity>mythic</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Privus, the All-Consuming Void</name>
@@ -64630,6 +64805,7 @@ _Null_ — As long as a permanent has left the battlefield this turn, colorless 
                 <rarity>rare</rarity>
             </set>
 			<related>Emptiness Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Scavenge</name>
@@ -64744,6 +64920,7 @@ _Null_ — At the beginning of your end step, if a permanent left the battlefiel
                 <rarity>rare</rarity>
             </set>
 			<related>Emptiness Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Winds of Despair</name>
@@ -65316,6 +65493,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Alchemist's Guildrune</name>
@@ -65335,6 +65513,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Pyromancer's Guildrune</name>
@@ -65354,6 +65533,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Adventurer's Guildrune</name>
@@ -65373,6 +65553,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Merchant's Guildrune</name>
@@ -65392,6 +65573,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Clothmaker's Guildrune</name>
@@ -65411,6 +65593,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Artificer's Guildrune</name>
@@ -65430,6 +65613,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Farmer's Guildrune</name>
@@ -65449,6 +65633,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Engineer's Guildrune</name>
@@ -65468,6 +65653,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Historian's Guildrune</name>
@@ -65487,6 +65673,7 @@ VI: You lose the game.</text>
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Obanok, Portent of the Fall</name>
@@ -65525,6 +65712,7 @@ _Pack Tactics_ — Whenever Obanok attacks, if you attacked with creatures with 
                 <rarity>Common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Hokorima Outfitter</name>
@@ -65843,6 +66031,7 @@ Rune spells you cast cost {1} less to cast, and you may spend mana as though it 
                 <code>SEI</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Augury Beetle</name>
@@ -66195,7 +66384,7 @@ When Blast Elemental dies, it deals damage equal to its power to target battle o
         </card>
         <card>
             <name>Blechemon, God of Winter</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 *Convoke Dwarves*
 At the beginning of combat on your turn, choose target Aura you control attached to a Dwarf you control. Create a token that's a copy of that Aura and attach it to target Dwarf you control.</text>
             <prop>
@@ -66235,6 +66424,7 @@ At the beginning of combat on your turn, choose target Aura you control attached
             </set>
 			<related>Elf Token</related>
 			<related>Blessed</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Break Ranks</name>
@@ -66686,6 +66876,7 @@ Whenever one or more cards an opponent owns are put into exile, that player lose
                 <code>SEI</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Dreerm and Nongai</name>
@@ -66725,6 +66916,7 @@ If this spell was indulged, that player may search their library for two basic l
                 <code>SEI</code>
                 <rarity>common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Dwarven Battleminer</name>
@@ -66824,6 +67016,7 @@ Exhaust — {4}{G}{G}: Put three +1/+1 counters on Eld Elder.</text>
                 <code>SEI</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Elden Imposter</name>
@@ -67256,6 +67449,7 @@ When Explosion Shield enters the battlefield, change the target of target instan
                 <code>SEI</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Extravagant Artist</name>
@@ -67813,6 +68007,7 @@ Exile three cards from your graveyard: Add {C}. Spend this mana only to cast spe
                 <rarity>rare</rarity>
             </set>
 			<related>Blessed</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Guppike Angler</name>
@@ -67895,6 +68090,7 @@ Whenever you cast an Elf spell, scry 1.</text>
                 <code>SEI</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Kangaroost</name>
@@ -68033,7 +68229,7 @@ Enchanted creature gets +1/+1 for each other creature you control that shares a 
         </card>
         <card>
             <name>Kinofinopiro, God of Autumn</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 *Convoke Goblins*
 During your turn, as long as you haven't activated an exhaust ability this turn, you may activate exhaust abilities as though they haven't been activated.
 Exhaust — {R}: Kinofinopiro deals 3 damage to target player.</text>
@@ -68093,7 +68289,7 @@ Whenever you cast a spell with convoke, or you cast a spell using mana from a co
         </card>
         <card>
             <name>Lekosilios Restored</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 Lands you control have "{T}: Add {A}." 
 You may play land cards from your graveyard or from exile.
 _Landfall_ — Whenever a land enters the battlefield under your control, draw X cards, Lekosilios Restored deals X damage to any target and you gain X life, where X is your devotion to aether.</text>
@@ -68683,6 +68879,8 @@ Enchanted creature has climbing and ward {1}.</text>
                 <code>SEI</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Needless Sabotage</name>
@@ -68958,7 +69156,7 @@ Put a +1/+1 counter on target creature. It gains hexproof until end of turn.</te
         </card>
         <card>
             <name>Prasinokari, Goddess of Summer</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 *Convoke Cats*
 Once during each of your turns, you may cast a spell you've incited without paying its mana cost.</text>
             <prop>
@@ -69362,7 +69560,7 @@ Exile Rozanoxi's Blessing.</text>
         </card>
         <card>
             <name>Rozanoxi, Goddess of Spring</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 *Convoke Elves*
 Deploy an Elf: Scry 1.
 At the beginning of your end step, if you've scried three or more cards this turn, put a +1/+1 counter on each Elf you control and untap them.</text>
@@ -69499,6 +69697,7 @@ Exhaust — {1}{G}: You may pay {0} instead of paying the mana cost of the next 
                 <code>SEI</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Scavenging Outcast</name>
@@ -69556,6 +69755,7 @@ Exhaust — {R}, Sacrifice another Goblin: Scion of Autumn deals 5 damage to tar
                 <rarity>mythic</rarity>
             </set>
 			<related>Blessed</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Scion of Summer</name>
@@ -69677,6 +69877,7 @@ Whenever an enchanted creature you control attacks alone, it gains indestructibl
                 <rarity>mythic</rarity>
             </set>
 			<related>Blessed</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Seivian Greenlands</name>
@@ -70438,6 +70639,7 @@ Exhaust — {1}{G}, {T}: Create a Grace enchantment token with vanishing 4 and "
                 <code>SEI</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>The Creation of Seivia</name>
@@ -70459,6 +70661,7 @@ Exhaust — {1}{G}, {T}: Create a Grace enchantment token with vanishing 4 and "
                 <code>SEI</code>
                 <rarity>mythic</rarity>
             </set>
+            <tag>ramp</tag>
 			<related>Blessed</related>
 			<related>The Creation of Seivia Emblem</related>
         </card>
@@ -70622,6 +70825,7 @@ When Traitorous Outsider enters the battlefield, if it was indulged, each oppone
                 <code>SEI</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Treetop Stalker</name>
@@ -70966,6 +71170,7 @@ Exhaust — {1}{B}: Put a deathtouch counter on Vicious Vipenguin.</text>
                 <code>SEI</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Vulturnip</name>
@@ -71296,6 +71501,7 @@ Scry 1.</text>
                 <code>CSEI</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Deadly Choreography</name>
@@ -71612,6 +71818,7 @@ Do this only once each turn.</text>
                 <rarity>mythic</rarity>
             </set>
 			<related>Elven Art</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Peruser of Art</name>
@@ -71649,6 +71856,7 @@ Do this only once each turn.</text>
                 <code>CSEI</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Rash Hunter</name>
@@ -71727,6 +71935,7 @@ Search your library for a basic land card, put it onto the battlefield tapped, t
                 <code>CSEI</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Solitary Exile</name>
@@ -72586,6 +72795,7 @@ _Odyssey_ — Whenever a creature you control explores, put a +1/+1 counter on A
                 <code>HGR</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Anemoi Stallion</name>
@@ -72683,6 +72893,7 @@ Create an Apple token.</text>
                 <rarity>mythic</rarity>
             </set>
 			<related>Apple Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Approaching Snowstorm</name>
@@ -72878,6 +73089,7 @@ _Ferocious_ — Whenever a creature you control deals 4 or more combat damage to
                 <rarity>rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Astral Spirit</name>
@@ -72995,6 +73207,7 @@ Augeas' power is equal to the number of creature types among non-Human creatures
                 <rarity>uncommon</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Betty Bouncer</name>
@@ -73984,6 +74197,7 @@ _Ferocious_ — As long as you control a creature with power 4 or greater, Delud
                 <code>HGR</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Denied by the Guild</name>
@@ -74022,6 +74236,7 @@ _Quick Sweep_ — Return target permanent card from your graveyard to your hand.
                 <code>HGR</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Desert Scuttler</name>
@@ -74127,7 +74342,7 @@ _Interfere_ — Target player sacrifices a creature.</text>
                 <colors>U</colors>
                 <cmc>4</cmc>
                 <manacost>3U</manacost>
-                <pt>1/1</pt>
+                <pt>3/3</pt>
                 <type>Legendary Creature — Human Orc Warrior</type>
                 <side>front</side>
                 <layout>normal</layout>
@@ -74155,6 +74370,7 @@ At the beginning of your first main phase, add two mana in any combination of co
                 <code>HGR</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Dragonform</name>
@@ -74400,6 +74616,7 @@ Draw a card.</text>
                 <rarity>uncommon</rarity>
             </set>
             <tag>cantrip</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Fake Dagger</name>
@@ -74592,6 +74809,7 @@ _Ferocious_ — At the beginning of combat on your turn, if you control a creatu
                 <rarity>uncommon</rarity>
             </set>
 			<related>River Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Francis Sanders</name>
@@ -74864,6 +75082,7 @@ You may play an additional land this turn.</text>
                 <code>HGR</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Guild Helmsman</name>
@@ -74901,6 +75120,7 @@ When Guild Stablehand enters the battlefield, if a player controls more lands th
                 <code>HGR</code>
                 <rarity>common</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Hades' Wrath</name>
@@ -75058,6 +75278,7 @@ Herc saddles Mounts and crews Vehicles as though his power were two greater.</te
                 <rarity>rare</rarity>
             </set>
 			<related>Ox Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Hired Mercenary</name>
@@ -75390,6 +75611,7 @@ Whenever you roll a natural 20, double the power and toughness of each creature 
                 <code>HGR</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Lepus, the Hare</name>
@@ -75565,6 +75787,7 @@ _Odyssey_ — Whenever a creature you control explores, creatures you control ga
                 <rarity>common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Mare of Thrace</name>
@@ -75663,6 +75886,7 @@ Target creature gets +4/+4 until end of turn. If this spell was kicked, that cre
 			<related>Power Word Heal</related>
 			<related>Restore to Life</related>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Medea, Sorceress of Colchis</name>
@@ -76421,6 +76645,7 @@ Whenever you cast an Elf spell, create a 1/1 green Elf creature token and you ga
                 <rarity>mythic</rarity>
             </set>
 			<related>The Golden Fleece</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Rejuvenating Springs</name>
@@ -76458,6 +76683,7 @@ Whenever you cast an Elf spell, create a 1/1 green Elf creature token and you ga
                 <rarity>uncommon</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Ring of the Impractical Weapon</name>
@@ -76928,7 +77154,7 @@ Whenever Spreader of Discord attacks, goad target creature defending player cont
         </card>
         <card>
             <name>Spark, the Unkillable</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 Enrage — Whenever Spark is dealt damage, put a retaliation counter on it.
 {1}, Remove three retaliation counters from Spark: Target creature gets +3/+0 until end of turn. Goad it.
 When Spark dies, you lose 5 life.</text>
@@ -77139,6 +77365,7 @@ Whenever Sun Titan enters the battlefield or attacks, you may return target perm
                 <code>HGR</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Swamps of Tirida</name>
@@ -77371,6 +77598,7 @@ When The False Cross enters the battlefield, if you control a commander creature
                 <rarity>mythic</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>The Lone Caveman</name>
@@ -77681,6 +77909,7 @@ _Odyssey_ — Whenever a creature you control explores, that creature has base p
                 <rarity>rare</rarity>
             </set>
 			<related>Apple Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Trident of the Sea</name>
@@ -78506,6 +78735,7 @@ Equipped creature gets +2/+0.
                 <code>HGR</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
 		</card>
 		<card>
 			<name>Frontier Mastodon</name>
@@ -78616,6 +78846,7 @@ _Ferocious_ — The creature you control gets +2/+2 until end of turn before it 
                 <code>HGR</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
 		</card>
 		<card>
 			<name>Cartographer's Companion</name>
@@ -78915,7 +79146,7 @@ Whenever you attack with three or more creatures, you may pay {R}{R}. If you do,
 		</card>
 		<card>
 			<name>Diamond Pick-Axe</name>
-            <text>*Indescructible*
+            <text>*Indestructible*
 Equipped creature gets +1/+1 and has "Whenever this creature attacks, create a Treasure token."</text>
             <prop>
                 <coloridentity>R</coloridentity>
@@ -79043,6 +79274,7 @@ Creatures of the chosen type get +1/+1.</text>
                 <rarity>uncommon</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
 		</card>
 		<card>
 			<name>Mirror Shield</name>
@@ -79469,6 +79701,7 @@ When Aether Elemental enters the battlefield, add {A}.</text>
                 <rarity>uncommon</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Blessing of Lysoerin</name>
@@ -79487,6 +79720,7 @@ _Domain_ — Draw X cards and you gain X life, where X is the number of basic la
                 <code>TRP</code>
                 <rarity>mythic</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Branch of Yggdrasil</name>
@@ -79542,6 +79776,7 @@ Create a tapped colorless land token named Everywhere that is all basic land typ
                 <rarity>rare</rarity>
             </set>
 			<related>Everywhere</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Cult of Morrofin</name>
@@ -79678,6 +79913,7 @@ If a source you don't control would deal damage, it deals 1 damage instead.</tex
                 <code>TRP</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Laser Elemental</name>
@@ -79755,6 +79991,7 @@ Whenever a land is put into your graveyard from the battlefield, draw a card.</t
                 <code>TRP</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Morgan von Morelli</name>
@@ -79834,6 +80071,7 @@ Whenever a land is put into your graveyard from the battlefield, draw a card.</t
                 <code>TRP</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Primordial Deer</name>
@@ -80058,6 +80296,7 @@ When Simulacrum Elemental dies, draw a card.</text>
                 <code>TRP</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>Trunk of Yggdrasil</name>
@@ -80117,6 +80356,7 @@ When World Elemental enters the battlefield, create a tapped colorless land toke
                 <rarity>rare</rarity>
             </set>
 			<related>Everywhere</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>World Tree Creeper</name>
@@ -80539,6 +80779,7 @@ Mystical spells you cast have multicast {1}. _(As you cast a mystical spell, you
                 <code>CTRP</code>
                 <rarity>mythic</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Felix, Elemental Dualist</name>
@@ -80897,6 +81138,7 @@ _Spellsling_ — If you've cast another spell this turn, you may draw a card. If
                 <rarity>rare</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Starlight Guide</name>
@@ -80915,6 +81157,7 @@ _Spellsling_ — If you've cast another spell this turn, you may draw a card. If
                 <code>CTRP</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Starry Form Archer</name>
@@ -81197,6 +81440,7 @@ As long as Wonderstruck Scavenger has three or more +1/+1 counters on it, it has
             </set>
             <related>Clue Token</related>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
 		</card>
 		<card>
 			<name>Slick Sequence</name>
@@ -81516,6 +81760,7 @@ When Alpine Paintmancer leaves the battlefield, sacrifice a land token.</text>
                 <rarity>uncommon</rarity>
             </set>
 			<related>Mountain Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Animated Ink</name>
@@ -82015,7 +82260,7 @@ Draw a card.</text>
                 <code>ZEL</code>
                 <rarity>uncommon</rarity>
             </set>
-            <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Capture Sphere</name>
@@ -82715,6 +82960,7 @@ When Elven Eleven enters the battlefield, if it was kicked, you may put a perman
                 <code>ZEL</code>
                 <rarity>mythic</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>En Passant</name>
@@ -83036,6 +83282,7 @@ When Famous Quarterback deals combat damage to a player, create that many Powerb
 			<related>Swamp Token</related>
 			<related>Mountain Token</related>
 			<related>Forest Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Favored Underdog</name>
@@ -83565,6 +83812,7 @@ _Duel_ — Whenever a creature you control attacks alone, add {R}{R}. Until end 
                 <rarity>rare</rarity>
             </set>
 			<related>Narrow Stadium Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Guarding Fencer</name>
@@ -84123,6 +84371,7 @@ Look at the top seven cards of your library. You may reveal a land card from amo
 			<related>Swamp Token</related>
 			<related>Mountain Token</related>
 			<related>Forest Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Last One Standing</name>
@@ -84162,6 +84411,7 @@ Look at the top seven cards of your library. You may reveal a land card from amo
                 <code>ZEL</code>
                 <rarity>common</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Lead Climber</name>
@@ -84813,6 +85063,7 @@ _Duel_ — Whenever a creature you control attacks alone, add X {R}, where X is 
                 <code>ZEL</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Post-Match Interview</name>
@@ -85356,6 +85607,7 @@ Ring of Action enters the battlefield tapped.
                 <rarity>common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Ring of Growth</name>
@@ -85377,6 +85629,7 @@ Ring of Growth enters the battlefield tapped.
                 <rarity>common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Ring of Hope</name>
@@ -85398,6 +85651,7 @@ Ring of Hope enters the battlefield tapped.
                 <rarity>common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Ring of Opportunity</name>
@@ -85419,6 +85673,7 @@ Ring of Opportunity enters the battlefield tapped.
                 <rarity>common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Ring of Persistence</name>
@@ -85440,6 +85695,7 @@ Ring of Persistence enters the battlefield tapped.
                 <rarity>common</rarity>
             </set>
             <tag>mana-rock</tag>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Rock Painter</name>
@@ -85479,6 +85735,7 @@ When Route Setter enters the battlefield, if an opponent control more lands than
                 <rarity>uncommon</rarity>
             </set>
 			<related>Plains Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Run on the Pitch</name>
@@ -85502,6 +85759,7 @@ When Route Setter enters the battlefield, if an opponent control more lands than
             </set>
 			<related>Incited Card</related>
 			<related>Athlete Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Ruthless Hunter</name>
@@ -86252,7 +86510,8 @@ Remove 6 defense counters, Sacrifice Swim Meet: Create two tapped Island tokens.
                 <code>ZEL</code>
                 <rarity>rare</rarity>
             </set>
-			<related count="2">Island Token</related>
+			<related>Island Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Swimming Pool</name>
@@ -86349,6 +86608,7 @@ Remove 6 defense counters, Sacrifice Swim Meet: Create two tapped Island tokens.
                 <code>ZEL</code>
                 <rarity>uncommon</rarity>
             </set>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Tenacious Latcher</name>
@@ -86428,6 +86688,7 @@ Create a tapped Forest token.</text>
                 <rarity>uncommon</rarity>
             </set>
 			<related>Forest Token</related>
+            <tag>ramp</tag>
         </card>
         <card>
             <name>Top Out</name>
@@ -86809,6 +87070,7 @@ Whenever this creature deals combat damage to a player, you may discard a card. 
                 <code>ZEL</code>
                 <rarity>rare</rarity>
             </set>
+            <tag>tutor</tag>
         </card>
         <card>
             <name>With Our Powers Combined</name>

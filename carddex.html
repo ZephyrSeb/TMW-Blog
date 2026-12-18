@@ -1,6 +1,7 @@
 <head>
     <title>TMW Blog</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="common.js"></script>
     <script src="carddex.js"></script>
 </head>
 <body onload="OnLoad()">
@@ -16,9 +17,14 @@
                 <a class="button" href="statistics.html"><div class="tooltip"><img src="assets/statistics-icon.svg" height="30px"/><span class="tooltiptext">Statistics</span></div></a>
     <p><label>Sort By:</label>
         <select name="sort" id="sort" onchange="ResetSearch()">
-            <option value="name">Alphabetical</option>
+            <option value="name">Name</option>
             <option value="color">Color</option>
             <option value="mv">Mana Value</option>
+            <option value="type">Type</option>
+            <option value="rarity">Rarity</option>
+            <option value="power">Power</option>
+            <option value="toughness">Toughness</option>
+            <option value="release">Release Date</option>
         </select>
     </p>
     <p class="alignr" id="card-count">Showing 1-0 of 0 cards.</p>
